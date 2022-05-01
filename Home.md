@@ -1,5 +1,5 @@
 0. Home
-1. 서비스
+1. [서비스](https://github.com/2022OSS/project/wiki/서비스-상세)
 - 서비스 상세
 - 사용 가이드
 - 기술 상세
