@@ -4,6 +4,6 @@
 - [사용 가이드](https://github.com/2022OSS/project/wiki/사용-가이드)
 - [기술 상세](https://github.com/2022OSS/project/wiki/기술-상세)
 2. 협업
-- 개발일지
-- 프로젝트 참여자
+- [개발일지](https://github.com/2022OSS/project/wiki/개발일지)
+- [프로젝트 참여자]()
 3. 회고
