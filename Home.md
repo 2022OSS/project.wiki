@@ -6,4 +6,5 @@
 2. 협업
 - [개발일지](https://github.com/2022OSS/project/wiki/개발일지)
 - [프로젝트 참여자](https://github.com/2022OSS/project/wiki/프로젝트-참여자)
-3. [회고](https://github.com/2022OSS/project/wiki/회고)
+3. 완성된 함수 설명 및 결과 이미지 
+4. [회고](https://github.com/2022OSS/project/wiki/회고)
